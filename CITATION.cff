@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use RULix, please cite the paper below."
+title: "RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction"
+type: software
+authors:
+  - family-names: Saretzky
+    given-names: Felix
+  - family-names: Pauly
+    given-names: Andreas
+  - family-names: Engel
+    given-names: Thomas
+  - family-names: Rehof
+    given-names: Jakob
+repository-code: "https://github.com/FelixSaretzky/RULix"
+license: Apache-2.0
+preferred-citation:
+  type: unpublished
+  title: "RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction"
+  authors:
+    - family-names: Saretzky
+      given-names: Felix
+    - family-names: Pauly
+      given-names: Andreas
+    - family-names: Engel
+      given-names: Thomas
+    - family-names: Rehof
+      given-names: Jakob
+  notes: "Submitted to CIRP CMS 2027. arXiv preprint pending, identifier to be added."
