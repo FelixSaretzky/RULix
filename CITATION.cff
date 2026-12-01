@@ -25,4 +25,7 @@ preferred-citation:
       given-names: Thomas
     - family-names: Rehof
       given-names: Jakob
-  notes: "Submitted to CIRP CMS 2027. arXiv preprint pending, identifier to be added."
+  year: 2026
+  doi: "10.48550/arXiv.2611.36076"
+  url: "https://arxiv.org/abs/2611.36076"
+  notes: "arXiv:2611.36076"

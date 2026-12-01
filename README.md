@@ -96,10 +96,13 @@ This version assumes a constant operating load.
 
 ```bibtex
 @misc{saretzky2026rulix,
-  title  = {RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction},
-  author = {Saretzky, Felix and Pauly, Andreas and Engel, Thomas and Rehof, Jakob},
-  year   = {2026},
-  note   = {Submitted to CIRP CMS 2027. arXiv preprint pending, arXiv:XXXX.XXXXX}
+      title={RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction},
+      author={Felix Saretzky and Andreas Pauly and Thomas Engel and Jakob Rehof},
+      year={2026},
+      eprint={2611.36076},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2611.36076},
 }
 ```
 
